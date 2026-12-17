@@ -289,6 +289,12 @@ body.is-leaving main { opacity: .25; transform: translateY(8px); transition: opa
 @keyframes heroImageIn { from { opacity: .3; transform: scale(1.035); } to { opacity: 1; transform: scale(1); } }
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 
+.review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.review-card { margin: 0; padding: 30px 28px; border: 1px solid var(--line); background: var(--surface); display: flex; flex-direction: column; gap: 16px; }
+.review-stars { color: var(--text); font-size: 12px; letter-spacing: .22em; }
+.review-card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.85; flex: 1; }
+.review-card footer { color: var(--soft); font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+
 @media (max-width: 1050px) {
   .header-inner, .container { width: min(var(--max), calc(100% - 40px)); }
   .main-nav { gap: 15px; }
@@ -324,6 +330,7 @@ body.is-leaving main { opacity: .25; transform: translateY(8px); transition: opa
   .section { padding: 78px 0; }
   .section-heading { align-items: flex-start; flex-direction: column; margin-bottom: 30px; }
   .cut-grid, .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 13px; }
+  .review-grid { grid-template-columns: 1fr; }
   .cut-image { height: 320px; }
   .gallery-photo { height: 340px; }
   .service-preview { grid-template-columns: 1fr; gap: 38px; }
